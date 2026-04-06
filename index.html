@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Urban Sanitation AI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+</head>
+
+<body>
+  <!-- INTRO SCREEN -->
+<div id="intro">
+  <div class="logo">
+    🧹
+    <h1>Urban AI</h1>
+  </div>
+</div>
+
+<div class="app">
+
+  <!-- HEADER -->
+
+  <div class="header">
+    🧹 Urban Sanitation AI
+  </div>
+
+  <!-- CHAT -->
+
+  <div class="chat-area" id="chat">
+    <div class="message bot">
+      👋 Upload an image and ask me anything about it.
+    </div>
+  </div>
+
+  <!-- INPUT -->
+
+ <div class="input-area">
+
+  <label class="upload-btn">
+    📎
+    <input type="file" id="imageUpload" accept="image/*">
+  </label>
+
+  <input type="text" id="userInput" placeholder="Ask something about the image...">
+
+  <button onclick="sendMessage()">➤</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
